@@ -1,0 +1,11 @@
+customerName,customerPhone,address,area,lat,lng,priority,timeWindowStart,timeWindowEnd,weightKg
+Ananya Rao,+91-98451-22011,"12th Main, HAL 2nd Stage",Indiranagar,12.9718,77.6412,URGENT,09:00,10:30,8.5
+Kiran Deshmukh,+91-98802-44190,"ITPL Main Road, Brookefield",Whitefield,12.9762,77.7215,URGENT,09:30,11:30,24.0
+Meera Krishnan,+91-99001-78312,"27th Main, Sector 1",HSR Layout,12.9126,77.6441,STANDARD,10:00,13:00,14.2
+Vikram Shetty,+91-97410-55821,"Infosys Gate 2, Hosur Rd",Electronic City,12.8495,77.6634,URGENT,10:00,12:00,45.0
+Priya Nair,+91-98450-91024,"9th Main, 4th Block",Jayanagar,12.9279,77.5832,STANDARD,11:00,14:00,6.8
+Rohan Kulkarni,+91-96112-33908,"Ecospace Business Park",Bellandur,12.9261,77.6798,STANDARD,10:30,13:30,18.5
+Sneha Iyer,+91-98867-10294,"Church Street, Shanthala Nagar",MG Road,12.9752,77.6048,URGENT,09:15,11:00,4.2
+Arjun Gowda,+91-99805-67213,"Manyata Tech Park Ring Rd",Hebbal,13.0451,77.6203,STANDARD,11:30,15:00,32.0
+Divya Menon,+91-97390-81244,"2nd Phase, Outer Ring Rd",JP Nagar,12.9078,77.5902,STANDARD,11:00,14:30,11.0
+Siddharth Joshi,+91-98441-60392,"World Trade Center, Brigade Gateway",Yeshwanthpur,13.0114,77.5549,STANDARD,12:00,16:00,52.0
